@@ -23,7 +23,7 @@
     <section class="view active" id="overview">
       <div class="hero">
         <div class="hero-copy"><span class="pill"><i></i> YOUR ENGINEERING COPILOT</span><h2>Turn bold ideas<br>into <em>buildable plans.</em></h2><p>A focused workspace to shape concepts, map components, and review early-stage engineering designs.</p><button class="primary" data-go="idea">Start a new concept <span>↗</span></button></div>
-        <div class="hero-art"><img class="engineer-visual" src="assets/engineer-visual.webp" alt="Engineering student with AI and computer science concepts"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="core"><span>BW</span><small>AI CORE</small></div><div class="node node-one">⌘<small>IDEATE</small></div><div class="node node-two">▦<small>PLAN</small></div><div class="node node-three">⌁<small>REVIEW</small></div><div class="crosshair">+</div></div>
+        <div class="hero-art"><img class="engineer-visual" src="assets/buildwise-ai-engineering-scene.webp" alt="AI-generated engineering and computer science innovation scene"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="core"><span>BW</span><small>AI CORE</small></div><div class="node node-one">⌘<small>IDEATE</small></div><div class="node node-two">▦<small>PLAN</small></div><div class="node node-three">⌁<small>REVIEW</small></div><div class="crosshair">+</div></div>
         <div class="hero-index">01 <span>/ 03</span></div>
       </div>
       <div class="section-head"><div><span class="eyebrow">THE WORKFLOW</span><h3>Three steps. One clear direction.</h3></div><span class="mono muted">BUILDER'S TOOLKIT / 001</span></div>
@@ -46,7 +46,20 @@
       <div class="module-heading"><span class="eyebrow">MODULE 03 / EARLY DESIGN VALIDATION</span><h2>Design <em>reviewer.</em></h2><p>Challenge your concept before you commit time and materials to a prototype.</p></div>
       <div class="work-grid"><div class="panel form-panel"><label>DESIGN DESCRIPTION <span>REQUIRED</span></label><textarea id="reviewInput" placeholder="Explain the design, how it works, main parts, expected loads or operating conditions..."></textarea><div class="field-row"><div><label>REVIEW FOCUS</label><select id="reviewFocus"><option>General design review</option><option>Mechanical / structural</option><option>Electrical / electronics</option><option>Thermal management</option><option>Usability / maintenance</option></select></div><div><label>MATURITY</label><select id="maturity"><option>Early concept</option><option>Detailed concept</option><option>Prototype stage</option></select></div></div><button class="primary full" data-action="review">Review design <span>↗</span></button><p class="micro">This review cannot certify safety, compliance, or structural integrity.</p></div><div class="panel output-panel"><div class="output-head"><span>REVIEW REPORT</span><span class="output-state" id="reviewState">AWAITING INPUT</span></div><div class="empty-state" id="reviewOutput"><div class="empty-symbol">⌁</div><h3>Think critically. Build confidently.</h3><p>Potential issues, missing information, validation tests, and improvement ideas will appear here.</p></div></div></div>
     </section>
-    <footer><span>BUILDWISE AI <b>·</b> ENGINEERING INNOVATION STUDIO</span><span>EDUCATIONAL USE ONLY <b>·</b> 2026</span></footer>
+    <section class="developer-section" id="developer">
+      <div class="developer-visual"><img src="assets/buildwise-ai-engineering-scene.webp" alt="BuildWise AI engineering and computer science concept artwork"><span class="visual-tag">BUILDWISE / DEVELOPER PROFILE</span></div>
+      <div class="developer-content">
+        <span class="eyebrow" data-i18n="devEyebrow">THE PERSON BEHIND THE PROJECT</span>
+        <h2 data-i18n="devTitle">Built with curiosity.<br><em>Designed for innovation.</em></h2>
+        <p class="developer-credit" data-i18n="devCredit">Developed by <strong>Mohamed Abdelnaser Ragab</strong><br>Computer Science Student — MSA University</p>
+        <div class="developer-actions">
+          <a class="developer-link instagram-link" href="https://www.instagram.com/its.7am0oo/" target="_blank" rel="noopener noreferrer"><span class="social-icon">◎</span><span><small data-i18n="instagramLabel">FOLLOW / CONTACT</small><strong>@its.7am0oo</strong></span><b>↗</b></a>
+          <a class="developer-link feedback-link" href="https://ig.me/m/its.7am0oo" target="_blank" rel="noopener noreferrer"><span class="social-icon">↗</span><span><small data-i18n="feedbackLabel">FEEDBACK & SUPPORT</small><strong data-i18n="feedbackTitle">Report a problem or share an idea</strong></span><b>↗</b></a>
+        </div>
+        <p class="developer-note" data-i18n="devNote">Found a bug, an issue, or have an idea to improve BuildWise? Message the developer on Instagram.</p>
+      </div>
+    </section>
+    <footer><span>BUILDWISE AI <b>·</b> ENGINEERING INNOVATION STUDIO</span><span data-i18n="footerLegal">Developed by Mohamed Abdelnaser Ragab · CS Student, MSA University · 2026</span></footer>
   </main>
   <div class="modal-backdrop" id="settingsModal"><div class="modal"><button class="close" id="closeModal">×</button><span class="eyebrow">CONNECTION SETTINGS</span><h3>Connect your AI engine.</h3><p>Enter your backend URL. Keep your AI API key on the server — never paste it into this website.</p><label>BACKEND ENDPOINT</label><input id="apiEndpoint" placeholder="Paste your Cloudflare Worker URL here later"><button class="primary full" id="saveEndpoint">Save endpoint</button><p class="micro">AI will be connected after publishing the website. Never place private API keys in this page.</p></div></div>
   <div class="toast" id="toast"></div><script src="app.js"></script>
