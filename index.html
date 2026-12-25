@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="BuildWise AI — an engineering innovation workspace for ideas, component planning, and early design review."><meta name="theme-color" content="#080d14"><title>BuildWise AI — Engineering Innovation Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <aside class="sidebar">
+    <a class="brand" href="#"><span class="brand-mark">B<span>✳</span></span><span>BUILDWISE<small>ENGINEERING INTELLIGENCE</small></span></a>
+    <div class="workspace-label">WORKSPACE</div>
+    <button class="nav active" data-view="overview"><i>⌂</i> Overview</button>
+    <button class="nav" data-view="idea"><i>✳</i> Idea generator <b>01</b></button>
+    <button class="nav" data-view="components"><i>▦</i> Component planner <b>02</b></button>
+    <button class="nav" data-view="review"><i>⌁</i> Design reviewer <b>03</b></button>
+    <div class="sidebar-bottom"><div class="status-dot"></div><span>AI SYSTEM <strong id="systemStatus">READY TO CONNECT</strong></span><div class="version">V1.0</div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><span class="eyebrow">ENGINEERING / INNOVATION STUDIO</span><h1 id="pageTitle">Build with clarity.</h1></div><div class="top-actions"><button class="lang-toggle" id="langToggle" type="button">العربية</button><button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light and dark theme">☀ <span> / </span> ☾</button><span class="live"><i></i> WORKSPACE ACTIVE</span><button class="icon-btn" title="Settings" id="settingsBtn">⚙</button><div class="avatar">BW</div></div></header>
+    <section class="view active" id="overview">
+      <div class="hero">
+        <div class="hero-copy"><span class="pill"><i></i> YOUR ENGINEERING COPILOT</span><h2>Turn bold ideas<br>into <em>buildable plans.</em></h2><p>A focused workspace to shape concepts, map components, and review early-stage engineering designs.</p><button class="primary" data-go="idea">Start a new concept <span>↗</span></button></div>
+        <div class="hero-art"><img class="engineer-visual" src="assets/engineer-visual.webp" alt="Engineering student with AI and computer science concepts"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="core"><span>BW</span><small>AI CORE</small></div><div class="node node-one">⌘<small>IDEATE</small></div><div class="node node-two">▦<small>PLAN</small></div><div class="node node-three">⌁<small>REVIEW</small></div><div class="crosshair">+</div></div>
+        <div class="hero-index">01 <span>/ 03</span></div>
+      </div>
+      <div class="section-head"><div><span class="eyebrow">THE WORKFLOW</span><h3>Three steps. One clear direction.</h3></div><span class="mono muted">BUILDER'S TOOLKIT / 001</span></div>
+      <div class="feature-grid">
+        <button class="feature-card" data-go="idea"><div class="card-top"><span class="number">01 / CONCEPT</span><span class="arrow">↗</span></div><div class="feature-icon">✳</div><h4>Idea generator</h4><p>Translate a rough engineering thought into a structured project brief.</p><span class="card-link">OPEN MODULE <b>→</b></span></button>
+        <button class="feature-card" data-go="components"><div class="card-top"><span class="number">02 / RESOURCES</span><span class="arrow">↗</span></div><div class="feature-icon">▦</div><h4>Component planner</h4><p>Explore candidate parts, their roles, and indicative cost ranges.</p><span class="card-link">OPEN MODULE <b>→</b></span></button>
+        <button class="feature-card" data-go="review"><div class="card-top"><span class="number">03 / VALIDATION</span><span class="arrow">↗</span></div><div class="feature-icon">⌁</div><h4>Design reviewer</h4><p>Surface assumptions, potential failure points, and questions to verify.</p><span class="card-link">OPEN MODULE <b>→</b></span></button>
+      </div>
+      <div class="notice"><span>ⓘ</span><p><strong>Engineering note</strong> — BuildWise is an educational concept-development aid. AI suggestions are preliminary and must be checked against calculations, datasheets, standards, and qualified engineering review.</p></div>
+    </section>
+    <section class="view tool-view" id="idea">
+      <div class="module-heading"><span class="eyebrow">MODULE 01 / CONCEPT DEVELOPMENT</span><h2>Idea <em>generator.</em></h2><p>Start with a problem, a rough thought, or a project ambition. Build a brief you can actually work from.</p></div>
+      <div class="work-grid"><div class="panel form-panel"><label>PROJECT IDEA <span>REQUIRED</span></label><textarea id="ideaInput" placeholder="Example: A low-cost smart irrigation system that monitors soil moisture for small farms..."></textarea><div class="field-row"><div><label>ENGINEERING DISCIPLINE</label><select id="ideaDiscipline"><option>Mechanical</option><option>Mechatronics</option><option>Electrical</option><option>Civil</option><option>Computer</option><option>Industrial</option><option>General / interdisciplinary</option></select></div><div><label>PROJECT LEVEL</label><select id="ideaLevel"><option>Student prototype</option><option>Concept study</option><option>Advanced prototype</option></select></div></div><button class="primary full" data-action="idea">Generate project brief <span>↗</span></button><p class="micro">AI output is a starting point, not a validated engineering specification.</p></div><div class="panel output-panel"><div class="output-head"><span>GENERATED BRIEF</span><span class="output-state" id="ideaState">AWAITING INPUT</span></div><div class="empty-state" id="ideaOutput"><div class="empty-symbol">✳</div><h3>Your concept, structured.</h3><p>Your project brief will appear here, including the problem, proposed solution, objectives, and assumptions.</p></div></div></div>
+    </section>
+    <section class="view tool-view" id="components">
+      <div class="module-heading"><span class="eyebrow">MODULE 02 / RESOURCE MAPPING</span><h2>Component <em>planner.</em></h2><p>Turn a project description into a preliminary bill of materials to research and verify.</p></div>
+      <div class="work-grid"><div class="panel form-panel"><label>PROJECT DESCRIPTION <span>REQUIRED</span></label><textarea id="componentInput" placeholder="Describe what the system should do, its environment, and any constraints..."></textarea><div class="field-row"><div><label>BUDGET RANGE</label><select id="budget"><option>Low-cost / student budget</option><option>Moderate budget</option><option>Budget flexible</option></select></div><div><label>AVAILABILITY</label><select id="availability"><option>Commonly available parts</option><option>Specialized parts allowed</option></select></div></div><button class="primary full" data-action="components">Plan components <span>↗</span></button><p class="micro">Prices and part compatibility must be independently verified.</p></div><div class="panel output-panel"><div class="output-head"><span>COMPONENT PLAN</span><span class="output-state" id="componentsState">AWAITING INPUT</span></div><div class="empty-state" id="componentsOutput"><div class="empty-symbol">▦</div><h3>Make the build tangible.</h3><p>A suggested component list, purpose, selection notes, and indicative cost considerations will appear here.</p></div></div></div>
+    </section>
+    <section class="view tool-view" id="review">
+      <div class="module-heading"><span class="eyebrow">MODULE 03 / EARLY DESIGN VALIDATION</span><h2>Design <em>reviewer.</em></h2><p>Challenge your concept before you commit time and materials to a prototype.</p></div>
+      <div class="work-grid"><div class="panel form-panel"><label>DESIGN DESCRIPTION <span>REQUIRED</span></label><textarea id="reviewInput" placeholder="Explain the design, how it works, main parts, expected loads or operating conditions..."></textarea><div class="field-row"><div><label>REVIEW FOCUS</label><select id="reviewFocus"><option>General design review</option><option>Mechanical / structural</option><option>Electrical / electronics</option><option>Thermal management</option><option>Usability / maintenance</option></select></div><div><label>MATURITY</label><select id="maturity"><option>Early concept</option><option>Detailed concept</option><option>Prototype stage</option></select></div></div><button class="primary full" data-action="review">Review design <span>↗</span></button><p class="micro">This review cannot certify safety, compliance, or structural integrity.</p></div><div class="panel output-panel"><div class="output-head"><span>REVIEW REPORT</span><span class="output-state" id="reviewState">AWAITING INPUT</span></div><div class="empty-state" id="reviewOutput"><div class="empty-symbol">⌁</div><h3>Think critically. Build confidently.</h3><p>Potential issues, missing information, validation tests, and improvement ideas will appear here.</p></div></div></div>
+    </section>
+    <footer><span>BUILDWISE AI <b>·</b> ENGINEERING INNOVATION STUDIO</span><span>EDUCATIONAL USE ONLY <b>·</b> 2026</span></footer>
+  </main>
+  <div class="modal-backdrop" id="settingsModal"><div class="modal"><button class="close" id="closeModal">×</button><span class="eyebrow">CONNECTION SETTINGS</span><h3>Connect your AI engine.</h3><p>Enter your backend URL. Keep your AI API key on the server — never paste it into this website.</p><label>BACKEND ENDPOINT</label><input id="apiEndpoint" placeholder="Paste your Cloudflare Worker URL here later"><button class="primary full" id="saveEndpoint">Save endpoint</button><p class="micro">AI will be connected after publishing the website. Never place private API keys in this page.</p></div></div>
+  <div class="toast" id="toast"></div><script src="app.js"></script>
+</body></html>
