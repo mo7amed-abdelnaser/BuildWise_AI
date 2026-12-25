@@ -35,3 +35,11 @@ body.light .rich-result th{background:#e1f0f1;color:#17424b}
 .project-rich-content.rich-result{font-size:11px;line-height:1.7;white-space:normal}
 .project-rich-content.rich-result h2{font-size:16px}.project-rich-content.rich-result h3{font-size:13px}.project-rich-content.rich-result th,.project-rich-content.rich-result td{padding:8px;font-size:10px}
 .project-record>div{flex:1;min-width:0}
+
+/* Mathematical notation in AI engineering reports */
+.rich-result .math-display{display:block;overflow-x:auto;max-width:100%;margin:18px 0;padding:14px 12px;border:1px solid var(--line);border-inline-start:3px solid var(--cyan);border-radius:6px;background:var(--panel2);text-align:center;color:var(--text)}
+.rich-result .math-inline{display:inline-block;max-width:100%;vertical-align:middle;color:var(--text)}
+.rich-result mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
+.rich-result mjx-container[display="true"]{margin:0!important;padding:3px 0}
+.rich-result .math-fallback .math-display,.rich-result .math-fallback .math-inline{font-family:ui-monospace,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--cyan)}
+.project-rich-content .math-display{margin:10px 0;padding:9px}
