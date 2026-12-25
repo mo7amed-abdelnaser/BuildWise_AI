@@ -1,25 +1,19 @@
-BuildWise AI — نسخة الرفع على GitHub
-====================================
+BuildWise AI — GitHub Edition (Separated Frontend)
 
-الملفات:
-- index.html: واجهة الموقع
-- style.css: التصميم والألوان والحركات والوضع الفاتح/الداكن
-- app.js: التفاعلات وتبديل العربية/الإنجليزية
-- assets/engineer-visual.webp: الصورة الرئيسية
-
-طريقة الرفع:
-1) فك ضغط الملف على جهازك.
-2) افتح GitHub وأنشئ Repository جديدًا باسم buildwise-ai (Public).
-3) اضغط Add file ثم Upload files.
-4) ارفع محتويات المجلد نفسها (index.html وstyle.css وapp.js ومجلد assets)، وليس ملف ZIP فقط.
-5) اضغط Commit changes.
-6) افتح Settings ثم Pages.
-7) اختر Deploy from a branch، ثم Branch: main و Folder: /(root)، ثم Save.
-8) انتظر ظهور رابط GitHub Pages وافتحه.
+المجلدات:
+- index.html : هيكل ومحتوى الصفحات فقط.
+- css/style.css : التصميم والألوان والتجاوب والوضع الفاتح/الداكن.
+- js/app.js : التفاعل والتنقل والترجمة والحسابات وحفظ المشاريع وربط AI endpoint.
+- assets/ : الصور المحلية المستخدمة في الواجهة.
 
 مهم:
-هذه نسخة الواجهة الأمامية. أدوات الموقع وتصميمها جاهزان، لكن الذكاء الاصطناعي لن يولّد النتائج قبل ربط Cloudflare Worker في خطوة لاحقة.
-بعد نشر الموقع سننشئ Worker ونفعّل Workers AI Binding باسم AI، ثم نضع رابط Worker في زر الإعدادات داخل الموقع.
-لا تضع أي API Key أو سر داخل ملفات GitHub أو JavaScript.
+لا يمكن الاستغناء عن HTML في موقع ويب تقليدي؛ فهو يحدد بنية ومحتوى الصفحة.
+لكن التنسيق منفصل بالكامل في CSS، والسلوك والوظائف منفصلة في JavaScript.
+لا توجد أكواد style أو JavaScript مضمنة داخل index.html.
 
-يمكن تجربة اللغة من زر العربية/English، والثيم من زر الشمس/القمر.
+النشر:
+ارفع جميع محتويات هذا المجلد إلى جذر GitHub repository مع الحفاظ على أسماء المجلدات.
+افتح index.html عبر GitHub Pages.
+
+وظائف الذكاء الاصطناعي تتطلب Backend/Cloudflare Worker؛ لا تضع مفاتيح API السرية في ملفات الواجهة.
+الحسابات والأدوات المحلية وحفظ المشاريع تعمل في المتصفح.
